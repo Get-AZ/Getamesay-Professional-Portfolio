@@ -16,6 +16,25 @@
   <a href="https://github.com/Get-AZ"><strong>GitHub Profile</strong></a>
 </p>
 
+## System Architecture
+
+```mermaid
+flowchart TD
+  N1["Project repositories"]
+  N2["Portfolio GitHub index"]
+  N3["Project source and evidence"]
+  N4["Live portfolio"]
+  N5["Project cards and case studies"]
+  N6["Project documentation"]
+  N1 --> N2
+  N2 --> N3
+  N1 --> N4
+  N4 --> N5
+  N6 --> N5
+```
+
+The GitHub repository provides a project index. The separate live site presents project summaries and case studies.
+
 ## Professional Summary
 
 Computer Science, AI, and Data Science educator and practitioner with extensive teaching experience and a project portfolio spanning applied machine learning, deep learning, natural language processing, recommender systems, production MLOps, Azure cloud deployment, business intelligence, and relational databases. Microsoft Azure Data Fundamentals (DP-900) certified.
