@@ -20,20 +20,21 @@
 
 ```mermaid
 flowchart TD
-  N1["Project repositories"]
-  N2["Portfolio GitHub index"]
-  N3["Project source and evidence"]
-  N4["Live portfolio"]
-  N5["Project cards and case studies"]
-  N6["Project documentation"]
+  N1["Open the GitHub portfolio index"]
+  N2["Browse projects by technical area"]
+  N3["Follow project links to source, reports, and evidence"]
+  N4["Open the live portfolio website"]
+  N5["Browse project summaries and case studies"]
+  N6["Review implementation details and published results"]
+  N7["Download available career materials"]
   N1 --> N2
   N2 --> N3
-  N1 --> N4
   N4 --> N5
-  N6 --> N5
+  N5 --> N6
+  N4 --> N7
 ```
 
-The GitHub repository provides a project index. The separate live site presents project summaries and case studies.
+The GitHub index organizes projects across machine learning, MLOps, cloud AI, generative AI, business intelligence, and databases. Follow the project links to inspect the technical evidence for each implementation. The live site provides a separate entry point for case studies and selected career materials.
 
 ## Professional Summary
 
