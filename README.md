@@ -18,17 +18,7 @@
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-  N1["`**Choose a portfolio entry point**
-The GitHub index and live website provide access to the published project material.`"]
-  N2["`**Browse the GitHub project index**
-Readers find projects by technical area and follow links to source files, reports, and evidence.`"]
-  N3["`**Open the live portfolio site**
-Readers browse project summaries and technical case studies and download available career materials.`"]
-  N1 --> N2
-  N1 --> N3
-```
+![Getamesay Professional Portfolio system architecture](docs/readme-system-architecture.svg)
 
 The GitHub index organizes projects across machine learning, MLOps, cloud AI, generative AI, business intelligence, and databases. Follow the project links to inspect the technical evidence for each implementation. The live site provides a separate entry point for case studies and selected career materials.
 
